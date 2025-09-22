@@ -1,0 +1,9 @@
+FROM openjdk:8
+
+WORKDIR /app
+
+COPY . /app/
+
+RUN javac src/main/java/org/example1/Main.java
+
+ENTRYPOINT ["java", "-cp", "src/main/java", "org.example1.Main"]
